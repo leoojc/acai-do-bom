@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Açaí do Bom">
+  <circle cx="32" cy="32" r="30" fill="#3b123c"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#FFC107" stroke-width="3"/>
+  <!-- copo estilizado -->
+  <path d="M20 26h24l-3.2 20a4 4 0 0 1-4 3.4H27.2a4 4 0 0 1-4-3.4L20 26Z" fill="#FFC107"/>
+  <ellipse cx="32" cy="26" rx="12" ry="3.2" fill="#5b1a5e"/>
+  <circle cx="27" cy="24.5" r="2.4" fill="#2e7d32"/>
+  <circle cx="36" cy="23.8" r="2" fill="#c2185b"/>
+  <!-- folha -->
+  <path d="M38 12c4-3 9-3 12-1-1 4-4 8-9 9-2.5.5-5-1-5.5-3.5C35.2 14.8 36.4 13 38 12Z" fill="#43a047"/>
+  <path d="M36 17c3-2 6-3 10-4" fill="none" stroke="#2e7d32" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
